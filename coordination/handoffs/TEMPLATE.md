@@ -1,0 +1,12 @@
+# Batch handoff
+- Task IDs / owner / reviewer:
+- Approved baseline SHA:
+- Branch / worktree / HEAD:
+- Allowed write paths:
+- Status / completed / remaining:
+- Changed files / commits:
+- Exact test commands and exit codes:
+- Known blockers / untested items:
+- Review cycles completed (max 2):
+- Next action:
+- If interrupted: preserve changes, stop writer, inspect git status before transfer.

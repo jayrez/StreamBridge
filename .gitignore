@@ -1,0 +1,83 @@
+
+# Secrets and local configuration
+
+.env
+
+.env.*
+
+!.env.example
+
+*.pem
+
+*.key
+
+secrets/
+
+
+
+# Node.js
+
+node_modules/
+
+dist/
+
+coverage/
+
+*.tsbuildinfo
+
+
+
+# Go
+
+bin/
+
+*.test
+
+*.out
+
+
+
+# Python
+
+.venv/
+
+__pycache__/
+
+*.pyc
+
+.pytest_cache/
+
+
+
+# Application data
+
+data/
+
+*.db
+
+*.db-shm
+
+*.db-wal
+
+
+
+# Agent-local configuration
+
+.claude/settings.local.json
+
+.agents/logs/
+
+coordination/logs/
+
+coordination/runtime/
+
+
+
+# IDE and OS
+
+.vscode/
+
+.idea/
+
+.DS_Store
+
